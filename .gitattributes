@@ -1,4 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
-
 Content/FPS/Effects/Textures/** filter=lfs diff=lfs merge=lfs -text
+Content/RAUL/Materials/PortoBelluno_V10/TA_PB10_Surface.uasset filter=lfs diff=lfs merge=lfs -text
