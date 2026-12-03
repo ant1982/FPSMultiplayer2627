@@ -1,0 +1,22 @@
+{
+  "FileVersion": 3,
+  "Version": 5,
+  "VersionName": "4.1.0-preview",
+  "FriendlyName": "Porto Belluno Dynamic Boat Water",
+  "Description": "Live hull exclusion for the eight supplied boat meshes.",
+  "Category": "Rendering",
+  "CanContainContent": false,
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "PBBoatWater",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "PBBoatWaterEditor",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit"
+    }
+  ]
+}
