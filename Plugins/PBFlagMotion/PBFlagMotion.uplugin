@@ -1,0 +1,32 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0.0",
+  "FriendlyName": "Porto Belluno Flag Motion",
+  "Description": "GPU animated hanging flags with pinned attachment vertices, per-actor wind controls and editor installer.",
+  "Category": "Level Design",
+  "CreatedBy": "Dragon Games Studio",
+  "EnabledByDefault": true,
+  "CanContainContent": false,
+  "Plugins": [
+    {
+      "Name": "PythonScriptPlugin",
+      "Enabled": true,
+      "TargetAllowList": [
+        "Editor"
+      ]
+    }
+  ],
+  "Modules": [
+    {
+      "Name": "PBFlagMotion",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "PBFlagMotionEditor",
+      "Type": "Editor",
+      "LoadingPhase": "PostEngineInit"
+    }
+  ]
+}
